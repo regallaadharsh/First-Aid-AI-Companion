@@ -1,0 +1,46 @@
+{
+  "name": "AI First Aid Companion",
+  "short_name": "First Aid",
+  "description": "Offline first aid guidance with voice assistance for emergency situations",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F9FAFB",
+  "theme_color": "#DC2626",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    }
+  ],
+  "categories": ["medical", "health", "emergency"],
+  "screenshots": [
+    {
+      "src": "/screenshot1.png",
+      "sizes": "540x720",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "CPR Guide",
+      "short_name": "CPR",
+      "description": "Quick access to CPR instructions",
+      "url": "/emergency/cpr",
+      "icons": [{ "src": "/favicon.ico", "sizes": "96x96" }]
+    },
+    {
+      "name": "Bleeding Control",
+      "short_name": "Bleeding",
+      "description": "Control severe bleeding",
+      "url": "/emergency/bleeding",
+      "icons": [{ "src": "/favicon.ico", "sizes": "96x96" }]
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false,
+  "lang": "en",
+  "dir": "ltr"
+}
